@@ -6,7 +6,7 @@
 
 ## Funcionalidad adicional propuesta por el equipo
 
-_(redactar en lenguaje natural, mismo nivel de formalidad que el modelo verbal)_
+El enunciado de "GeoMap" permite que cada usuario cree sus propios mapas personalizados, pero no contempla que estos puedan compartirse. El equipo propone agregar la posibilidad de compartir un mapa personalizado con otros usuarios del sistema. El propietario del mapa podrá elegir con quién lo comparte y con qué nivel de permiso: solo lectura, para que los demás puedan consultarlo, o edición, para que además puedan modificar sus capas. El propietario podrá cambiar o retirar esos permisos en cualquier momento. Cada usuario con acceso verá el mapa compartido junto con sus propios mapas.
 
 ## Requisito de calidad asociado
 
