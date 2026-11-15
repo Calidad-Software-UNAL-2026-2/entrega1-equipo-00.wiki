@@ -14,9 +14,8 @@ asociados a dicho proceso.
 > de ISO/IEC/IEEE 12207 y CMMI.
 
 ## Desarrollo del tailoring
-
-_(redactar aquí)_
-
+<!-- piloto -->
+Nota de prueba del piloto: el riesgo [RSG-04] se registró como issue.
 ---
 
 > El Registro de Riesgos completo (causa, efecto, responsable, análisis
