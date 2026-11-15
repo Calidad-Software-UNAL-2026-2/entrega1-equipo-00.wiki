@@ -2,6 +2,8 @@
 
 > **Tipo de documento:** página de trabajo del equipo. Complete la tabla de la sección 1 en esta misma página. La caracterización y las medidas de cada característica seleccionada **no** van aquí: se registran como issues `[CAR-XX]` y `[MED-XX]` (sección 2).
 
+> **Ejemplo del equipo docente (GeoMap):** solo se completó la fila de *Eficiencia de desempeño* para mostrar el formato. Ver #17 y sus medidas #18 y #19.
+
 ---
 
 ## 1. Selección (ISO/IEC 25010:2011)
@@ -11,7 +13,7 @@ Seleccione **como mínimo cinco (5)** de las ocho características, teniendo en 
 | Característica | ¿Se incluye? (Sí / No) | Justificación | Issue `[CAR-XX]` |
 |---|---|---|---|
 | Adecuación funcional | | | |
-| Eficiencia de desempeño | | | |
+| Eficiencia de desempeño | Sí | El usuario final consulta mapas con varias capas desde el celular, en campo (#16, riesgo #9). Además se identificó una necesidad implícita: el consumo de datos móviles. | #17 `[CAR-01]` |
 | Compatibilidad | | | |
 | Usabilidad | | | |
 | Fiabilidad | | | |
