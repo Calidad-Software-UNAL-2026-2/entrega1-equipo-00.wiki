@@ -41,27 +41,3 @@ Registren aquí el reparto antes de empezar.
 
 > Marca ✅ cuando un artefacto esté listo. Recuerden que cualquier
 > integrante debe poder explicar cualquier sección en la sustentación.
-
-<!-- entrega-2 -->
-## Entrega 2 — Plan de calidad + actualización del PMP
-
-La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Project. Las páginas nuevas tienen el prefijo `E2-` y están en la sección **Entrega 2** del menú lateral. Lo entregado en la Entrega 1 quedó guardado en la etiqueta `entrega-1-final`.
-
-| Paso | Contenido | Dónde vive | Estado |
-|---|---|---|---|
-| 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | ⬜ |
-| 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ⬜ |
-| 2 | Escenarios y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | ⬜ |
-| 3 | KPI de cada proceso crítico | Páginas `E2-03b-KPI-<Proceso>`, ... (molde: [[E2-03a-Molde-KPI-Proceso]]) | ⬜ |
-| 4 | Tres ciclos PDCA | Páginas `E2-04b-PDCA-<Proceso>`, ... (molde: [[E2-04a-Molde-PDCA]]) | ⬜ |
-| 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | ⬜ |
-| 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ⬜ |
-
-**Paso 6 — historial de revisiones.** Al inicio de [[08a-PMP]] agreguen una tabla como esta, en lenguaje natural. La versión de la Entrega 1 es la primera:
-
-| Versión | Fecha | Secciones que cambiaron | Por qué |
-|---|---|---|---|
-| 1.0 | _(fecha de cierre de la Entrega 1)_ | Versión inicial | Entrega 1 |
-| 2.0 | | | |
-
-> Marca ✅ cuando un artefacto esté listo. Recuerden que cualquier integrante debe poder explicar cualquier medida, KPI o ciclo PDCA en la sustentación.
