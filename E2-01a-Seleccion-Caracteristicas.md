@@ -17,7 +17,7 @@ Seleccione **como mínimo cinco (5)** de las ocho características, teniendo en 
 | Compatibilidad | | | |
 | Usabilidad | | | |
 | Fiabilidad | | | |
-| Seguridad | | | |
+| Seguridad | Si | GeoMap guarda la ubicación de cada usuario y su perfil (#7). Una filtración expone dónde vive o trabaja una persona. Ningún RNF lo pedía: es una necesidad implícita del dominio.  | `[CAR-02]` |
 | Mantenibilidad | | | |
 | Portabilidad | | | |
 
